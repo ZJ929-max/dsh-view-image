@@ -30,7 +30,7 @@ DSH 内置的 `read_image` 只认得 PNG / JPEG / WebP / GIF。这个插件补�
 
 ```
 plugin_manager install_bundle
-  target: C:\Users\zij10\OneDrive\Documents\deepseek-harness\default-workspace\view-image
+  target: %USERPROFILE%\OneDrive\Documents\deepseek-harness\default-workspace\view-image
 ```
 
 或者 **插件 → 添加插件 → 选择本地目录**，指到同一个目录。装完在插件页会出现「看图（更多格式）」这一行；新工具 `view_image` 立刻可用，不需要重启。
