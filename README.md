@@ -1,5 +1,7 @@
 # dsh-view-image
 
+> **English:** Open images `read_image` can't: jxl, avif, heic, bmp, tif on Windows.
+
 让 agent 看见 `read_image` 读不了的图片：JXL、AVIF、HEIC/HEIF、BMP、TIFF（PSD 需要 ImageMagick）。
 
 给 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 用的插件。内置的 `read_image` 只认 PNG / JPEG / WebP / GIF；这个插件新增工具 `view_image`：先把文件转成 PNG，再把**图像本身**作为图像块返回 —— 和 `read_image` 走同一条附件链路，模型能直接看见。
