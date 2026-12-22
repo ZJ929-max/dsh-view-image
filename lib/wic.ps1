@@ -1,6 +1,9 @@
-# This Source Code Form is subject to the terms of the Mozilla Public
-# License, v. 2.0. If a copy of the MPL was not distributed with this
-# file, You can obtain one at https://mozilla.org/MPL/2.0/.
+# SPDX-License-Identifier: LicenseRef-PerryLink-MPLNC-1.0
+# Copyright (c) 2026 ZJ929-max
+# This Source Code Form is subject to the terms of the MPLNC-1.0
+# License (PerryLink edition, revised 2026-12-21). If a copy of the License was not distributed with this file, You
+# can obtain one at https://github.com/PerryLink/mplnc/blob/main/LICENSE.
+# No license is granted to Anthropic, PBC or any other Excluded Party.
 #
 # dsh-view-image / lib/wic.ps1
 #
