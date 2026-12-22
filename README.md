@@ -122,4 +122,4 @@ CI 见 [.github/workflows/ci.yml](.github/workflows/ci.yml)：Ubuntu 只跑静�
 
 ## 许可
 
-MPL-2.0，见 [LICENSE](LICENSE)。本项目的 AI 参与情况见 [AI-DISCLOSURE.md](AI-DISCLOSURE.md)。
+MITNC-1.0（MIT + NO CLAUDE），见 [LICENSE](LICENSE)。本项目的 AI 参与情况见 [AI-DISCLOSURE.md](AI-DISCLOSURE.md)。

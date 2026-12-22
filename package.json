@@ -2,7 +2,7 @@
   "name": "dsh-view-image",
   "version": "0.1.0",
   "description": "view_image：把 jxl / avif / heic / heif / bmp / tiff（psd 需 ImageMagick）转成 PNG 后返回图像块。只读、带缓存、长边限幅。",
-  "license": "MPL-2.0",
+  "license": "SEE LICENSE IN LICENSE",
   "type": "module",
   "main": "index.js",
   "exports": {
